@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Semaforo Condicion</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='./node_modules/bootstrap/dist/css/bootstrap.min.css'>
+</head>
+<body class="bg-dark p-5">
+    <div class="container">
+        <div class="form-check">
+            <input 
+                class="form-check-input" 
+                type="radio" 
+                name="color" 
+                value="rojo"
+                id="radio_rojo"
+            >
+            <label class="form-check-label bg-danger" for="radio_rojo">
+                rojo
+            </label>
+        </div>
+        <div class="form-check">
+            <input 
+                class="form-check-input" 
+                type="radio" 
+                name="color"
+                value="amarillo" 
+                id="radio_amarillo"
+                checked
+            >
+            <label class="form-check-label bg-warning" for="radio_amarillo">
+                amarillo
+            </label>
+        </div>
+        <div class="form-check">
+            <input 
+                class="form-check-input" 
+                type="radio" 
+                name="color" 
+                value="verde"
+                id="radio_verde" 
+            >
+            <label class="form-check-label bg-success" for="radio_verde">
+                verde
+            </label>
+        </div>
+    </div>
+
+    <h1 class="text-white" 
+        id="txt_resultado"
+    >
+        
+    </h1>
+
+    <script src='./node_modules/bootstrap/dist/js/bootstrap.min.js'>
+        
+        
+    </script>
+    <!-- <script src="./public/js/semaforo.js"></script> -->
+    <!-- <script src="./public/js/semaforo_if.js"></script> -->
+    <script src="./public/js/semaforo_switch.js"></script>
+</body>
+</html>
